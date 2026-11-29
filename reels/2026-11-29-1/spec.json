@@ -1,0 +1,73 @@
+{
+ "topic": "Felicitar las fiestas a tus clientes para que te vuelvan a llamar en enero: saca del CRM la lista de quienes te compraron este año, escríbeles uno a uno por WhatsApp con su nombre y lo que hiciste para ellos (nada de imagen genérica por difusión) y deja una puerta abierta a enero, con un recordatorio en el CRM para volver a escribir",
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "¿Tu «felices<br>fiestas» acaba<br><em>en «igualmente»?</em>",
+   "size": 122,
+   "dur": 5,
+   "mock": {
+    "type": "chat",
+    "name": "Cliente",
+    "msgs": [
+     {"from": "out", "lines": ["¡Felices fiestas", "a todos!"]},
+     {"from": "in", "text": "Igualmente"}
+    ]
+   },
+   "footer": "3 pasos para que te llamen en enero"
+  },
+  {
+   "label": "PASO 1",
+   "title": "Saca la lista<br><em>del año.</em>",
+   "size": 112,
+   "dur": 6.5,
+   "mock": {
+    "type": "form",
+    "title": "Ficha del cliente",
+    "fields": [
+     {"q": "Trabajo", "a": "Baño reformado en mayo"},
+     {"q": "Próximo paso", "a": "Revisión en primavera"}
+    ],
+    "badge": "✓ EN LA LISTA"
+   },
+   "note": "Solo los que <b>te compraron este año.</b>"
+  },
+  {
+   "label": "PASO 2",
+   "title": "Uno a uno,<br><em>con su nombre.</em>",
+   "size": 112,
+   "dur": 6.5,
+   "mock": {
+    "type": "compare",
+    "bad_t": "ASÍ NO",
+    "bad": ["Imagen genérica", "Lista de difusión"],
+    "good_t": "ASÍ SÍ",
+    "good": ["Con su nombre", "Lo que le hiciste"]
+   },
+   "note": "Que se note que <b>es solo para él.</b>"
+  },
+  {
+   "label": "PASO 3",
+   "title": "Deja una<br><em>puerta abierta.</em>",
+   "size": 112,
+   "dur": 6.5,
+   "mock": {
+    "type": "script",
+    "title": "Mensaje por WhatsApp",
+    "lines": ["Hola Marta, felices fiestas", "¿Qué tal va el baño?", "En enero tengo huecos si necesitas algo"]
+   },
+   "note": "Y en el CRM, <b>cuándo volver a escribir.</b>"
+  },
+  {
+   "kind": "cta",
+   "title": "Que en enero<br><em>te llamen.</em>",
+   "dur": 6,
+   "items": [
+    "Lista de clientes del año",
+    "Uno a uno, con su nombre",
+    "Una puerta abierta a enero"
+   ]
+  }
+ ],
+ "caption": "¿Tu «felices fiestas» a los clientes acaba en un «igualmente» y nada más? 🎄\n\nEn diciembre a todos les llega la misma imagen con el mismo texto, y se contesta sin leerla. Con el mismo rato puedes mandar un mensaje que se recuerde y que deje enero un poco menos vacío.\n\nAsí lo haces:\n\n→ Paso 1, saca la lista del año: en el CRM (o en tus facturas) apunta a los que te compraron este año, qué les hiciste y cuándo. Si a alguno le toca revisión o mantenimiento, márcalo\n→ Paso 2, uno a uno y con su nombre: por WhatsApp, a cada uno, con su nombre y una línea sobre lo que hicisteis juntos. Nada de imagen genérica ni lista de difusión, porque eso se nota al primer vistazo\n→ Paso 3, deja una puerta abierta: pregúntale qué tal sigue el trabajo y dile que en enero tienes huecos por si necesita algo. Luego pon en el CRM un recordatorio para volver a escribir a quien te conteste\n\nNuestra opinión: diez mensajes escritos a mano rinden más que cien copiados. Tu cliente ya te conoce y solo necesita que le recuerdes que sigues ahí.\n\n¿A cuántos clientes de este año les escribirías uno a uno? Cuéntanoslo en comentarios.\n\nGuárdalo y síguenos para más tips 🧡\n\n#ceosgrowth #autonomos #negocioslocales #clientes #pymes #emprendedores #whatsappbusiness"
+}
