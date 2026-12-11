@@ -1,0 +1,70 @@
+{
+ "topic": "Respuestas rápidas de WhatsApp Business para no escribir lo mismo a cada cliente: apunta los mensajes que más repites (zona, precio orientativo, pedir cita, formas de pago), guárdalos en Herramientas para la empresa → Respuestas rápidas con un atajo (/zona, /cita) y en el chat escribe «/», elige el atajo y añade su nombre antes de enviar",
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "¿Escribes el<br>mismo mensaje<br><em>cada día?</em>",
+   "size": 128,
+   "dur": 5,
+   "mock": {
+    "type": "chat",
+    "name": "Cliente",
+    "msgs": [
+     {"from": "in", "text": "¿Trabajáis por mi zona?"},
+     {"from": "out", "lines": ["Sí, trabajamos en", "toda la provincia y..."]}
+    ]
+   },
+   "footer": "3 pasos para contestar en segundos"
+  },
+  {
+   "label": "PASO 1",
+   "title": "Apunta lo que<br><em>más repites.</em>",
+   "size": 112,
+   "dur": 6.5,
+   "mock": {
+    "type": "checklist",
+    "items": ["Zona donde trabajas", "Precio orientativo", "Pedir cita", "Formas de pago"]
+   },
+   "note": "Míralo en tus chats de <b>la última semana.</b>"
+  },
+  {
+   "label": "PASO 2",
+   "title": "Guárdalo con<br><em>un atajo.</em>",
+   "size": 112,
+   "dur": 6.5,
+   "mock": {
+    "type": "form",
+    "title": "Respuestas rápidas",
+    "fields": [
+     {"q": "Atajo", "a": "/zona"},
+     {"q": "Mensaje", "a": "Trabajamos en toda la provincia"}
+    ],
+    "badge": "✓ GUARDADA"
+   },
+   "note": "Herramientas para la empresa → <b>Respuestas rápidas.</b>"
+  },
+  {
+   "label": "PASO 3",
+   "title": "Escribe «/» y<br><em>personaliza.</em>",
+   "size": 112,
+   "dur": 6.5,
+   "mock": {
+    "type": "script",
+    "title": "Escribes /cita",
+    "lines": ["Hola Marta,", "tengo hueco el jueves a las 10", "o el viernes a las 17. ¿Cuál te va?"]
+   },
+   "note": "Añade <b>su nombre</b> antes de enviar."
+  },
+  {
+   "kind": "cta",
+   "title": "Contesta en<br><em>segundos.</em>",
+   "dur": 6,
+   "items": [
+    "Lo que más repites",
+    "Guardado con un atajo",
+    "Su nombre antes de enviar"
+   ]
+  }
+ ],
+ "caption": "¿Cuántas veces al día escribes «sí, trabajamos por tu zona»? 💬\n\nCada vez que tecleas lo mismo desde cero pierdes un rato, y el cliente que espera respuesta se va a preguntar a otro. WhatsApp Business trae una función gratis para guardar esas respuestas.\n\nAsí lo haces:\n\n→ Paso 1, apunta lo que más repites: abre tus chats de la última semana y busca las respuestas que escribes una y otra vez. Suelen ser la zona donde trabajas, el precio orientativo, cómo pedir cita y las formas de pago\n→ Paso 2, guárdalo con un atajo: en WhatsApp Business ve a Ajustes → Herramientas para la empresa → Respuestas rápidas, pulsa + y escribe el mensaje. Ponle un atajo corto que recuerdes, como /zona o /cita\n→ Paso 3, escribe «/» y personaliza: en el chat escribe la barra, elige el atajo y el mensaje aparece entero. Antes de enviarlo añade el nombre del cliente y cambia lo que haga falta, para que no suene a robot\n\nNuestra opinión: contestar rápido vale poco si suena copiado. El atajo te ahorra teclear, pero el nombre y el detalle los pones tú.\n\n¿Qué mensaje es el que más repites tú? Cuéntanoslo en comentarios.\n\nGuárdalo y síguenos para más tips 🧡\n\n#ceosgrowth #whatsappbusiness #autonomos #negocioslocales #clientes #pymes #emprendedores"
+}
