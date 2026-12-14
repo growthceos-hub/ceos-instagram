@@ -1,0 +1,95 @@
+{
+ "topic": "Trabajos extra a mitad de trabajo sin discusiones al cobrar: cuando el cliente pide «ya que estás…», di el precio y el tiempo antes de tocarlo, confírmalo por WhatsApp (qué, cuánto, cuántos días más) y espera su OK por escrito, y ponlo en la factura como línea aparte con la fecha de ese OK",
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "«Ya que estás…»<br>y luego<br><em>no lo paga.</em>",
+   "size": 124,
+   "dur": 5,
+   "mock": {
+    "type": "chat",
+    "name": "Cliente",
+    "msgs": [
+     {
+      "from": "in",
+      "text": "Ya que estás, ¿me cambias el grifo?"
+     },
+     {
+      "from": "out",
+      "text": "Vale, sin problema"
+     }
+    ]
+   },
+   "footer": "3 pasos para cobrar los extras"
+  },
+  {
+   "label": "PASO 1",
+   "title": "Precio antes<br>de <em>tocarlo.</em>",
+   "size": 112,
+   "dur": 6.5,
+   "mock": {
+    "type": "compare",
+    "bad_t": "ASÍ NO",
+    "bad": [
+     "Lo hago y ya veremos"
+    ],
+    "good_t": "ASÍ SÍ",
+    "good": [
+     "Esto cuesta tanto",
+     "Y es medio día más"
+    ]
+   },
+   "note": "Ahí mismo, <b>antes de empezar.</b>"
+  },
+  {
+   "label": "PASO 2",
+   "title": "Su OK<br><em>por escrito.</em>",
+   "size": 112,
+   "dur": 6.5,
+   "mock": {
+    "type": "script",
+    "title": "MENSAJE POR WHATSAPP",
+    "lines": [
+     "Extra: cambio de grifo",
+     "Precio: 85 € más IVA",
+     "Tiempo: medio día más",
+     "¿Me confirmas y lo hago?"
+    ]
+   },
+   "note": "No empieces <b>hasta que conteste.</b>"
+  },
+  {
+   "label": "PASO 3",
+   "title": "Línea aparte<br><em>en la factura.</em>",
+   "size": 112,
+   "dur": 6.5,
+   "mock": {
+    "type": "form",
+    "title": "Factura",
+    "fields": [
+     {
+      "q": "Trabajo pactado",
+      "a": "Reforma del baño"
+     },
+     {
+      "q": "Extra",
+      "a": "Grifo (OK por WhatsApp)"
+     }
+    ],
+    "badge": "✓ SIN DISCUSIÓN"
+   },
+   "note": "Con la <b>fecha de su OK.</b>"
+  },
+  {
+   "kind": "cta",
+   "title": "Cobra cada<br><em>extra.</em>",
+   "dur": 6,
+   "items": [
+    "Precio antes de tocarlo",
+    "Su OK por WhatsApp",
+    "Línea aparte en factura"
+   ]
+  }
+ ],
+ "caption": "¿Te han pedido «ya que estás…» y luego no te lo han querido pagar? 🔧\n\nEl extra que haces sin hablar de precio acaba en discusión el día de cobrar: el cliente pensaba que iba incluido y tú te comes el material y las horas.\n\nAsí lo haces:\n\n→ Paso 1, precio antes de tocarlo: cuando te pidan algo que no estaba en el presupuesto, para y di ahí mismo cuánto cuesta y cuánto tiempo más te lleva. Nada de «luego lo vemos»\n→ Paso 2, su OK por escrito: mándale un WhatsApp corto con qué vas a hacer, el precio y los días de más, y termina con «¿me confirmas y lo hago?». No empieces hasta que conteste\n→ Paso 3, línea aparte en la factura: ponlo separado del trabajo pactado y anota la fecha de su OK. Si pregunta, le enseñas su propio mensaje\n\nNuestra opinión: decir el precio del extra en el momento da un poco de corte, pero discutirlo el día de cobrar da mucho más.\n\n¿Cuál es el «ya que estás» que más te piden a ti? Cuéntanoslo en comentarios.\n\nGuárdalo y síguenos para más tips 🧡\n\n#ceosgrowth #autonomos #reformas #negocioslocales #clientes #pymes #emprendedores"
+}
