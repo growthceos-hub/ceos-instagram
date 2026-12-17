@@ -1,0 +1,79 @@
+{
+ "topic": "Presupuesto con fecha de validez para que el cliente decida: pon «válido hasta» junto al total con un motivo real (precios de material o tu agenda), apunta en el CRM un recordatorio 3 días antes de que caduque y ese día mándale un WhatsApp corto avisando de la fecha y preguntando si le reservas el hueco",
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "Tu presupuesto<br>no caduca…<br><em>y nadie firma.</em>",
+   "size": 124,
+   "dur": 5,
+   "mock": {
+    "type": "chat",
+    "name": "Cliente",
+    "msgs": [
+     {"from": "in", "text": "Lo miro con calma y te digo"},
+     {"from": "out", "text": "Perfecto, sin prisa"}
+    ]
+   },
+   "footer": "3 pasos para que te contesten"
+  },
+  {
+   "label": "PASO 1",
+   "title": "Ponle fecha<br><em>de validez.</em>",
+   "size": 112,
+   "dur": 6.5,
+   "mock": {
+    "type": "form",
+    "title": "Presupuesto",
+    "fields": [
+     {"q": "Total", "a": "2.400 € + IVA"},
+     {"q": "Válido hasta", "a": "15 de enero"}
+    ],
+    "badge": "✓ CON FECHA"
+   },
+   "note": "Junto al total y con <b>un motivo real.</b>"
+  },
+  {
+   "label": "PASO 2",
+   "title": "Aviso en<br><em>el CRM.</em>",
+   "size": 112,
+   "dur": 6.5,
+   "mock": {
+    "type": "timeline",
+    "rows": [
+     {"n": "1", "d": "DÍA 1", "t": "Lo envías"},
+     {"n": "2", "d": "DÍA 12", "t": "Salta el aviso"},
+     {"n": "3", "d": "DÍA 15", "t": "Caduca"}
+    ]
+   },
+   "note": "Recordatorio <b>3 días antes.</b>"
+  },
+  {
+   "label": "PASO 3",
+   "title": "Avísale<br><em>de la fecha.</em>",
+   "size": 112,
+   "dur": 6.5,
+   "mock": {
+    "type": "script",
+    "title": "MENSAJE POR WHATSAPP",
+    "lines": [
+     "Hola, Ana:",
+     "tu presupuesto vence el día 15.",
+     "Luego tendría que revisarlo.",
+     "¿Te reservo la fecha?"
+    ]
+   },
+   "note": "Corto y con <b>una pregunta fácil.</b>"
+  },
+  {
+   "kind": "cta",
+   "title": "Que tu presupuesto<br><em>tenga fecha.</em>",
+   "dur": 6,
+   "items": [
+    "«Válido hasta» junto al total",
+    "Aviso 3 días antes",
+    "WhatsApp con la fecha"
+   ]
+  }
+ ],
+ "caption": "¿Mandas presupuestos que se quedan en «lo miro y te digo» para siempre? 📄\n\nUn presupuesto sin fecha no le pide nada al cliente: lo puede mirar hoy, en un mes o nunca. Y tú no sabes cuándo volver a escribirle sin parecer pesado.\n\nAsí lo haces:\n\n→ Paso 1, fecha de validez: escribe «Válido hasta el día X» al lado del total, con un motivo real (los precios del material cambian o tu agenda se llena). Si no tienes motivo, no te lo inventes\n→ Paso 2, aviso en el CRM: el día que lo envías, apunta un recordatorio 3 días antes de que caduque. Así no depende de tu memoria\n→ Paso 3, avísale de la fecha: ese día mándale un WhatsApp corto: «tu presupuesto vence el día 15, luego tendría que revisarlo, ¿te reservo la fecha?»\n\nNuestra opinión: la fecha de validez te da una excusa honesta para volver a escribir, y eso vale más que cualquier descuento.\n\n¿Cuántos días de validez pones tú a tus presupuestos? Cuéntanoslo en comentarios.\n\nGuárdalo y síguenos para más tips 🧡\n\n#ceosgrowth #autonomos #presupuestos #negocioslocales #ventas #pymes #emprendedores"
+}
